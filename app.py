@@ -46,3 +46,4 @@ def build_demo():
 
 if __name__ == "__main__":
     build_demo().launch()
+gr.Markdown("使用說明：請在「新增評論」輸入餐廳評價，並於「餐廳統計」查看各餐廳排行。")
