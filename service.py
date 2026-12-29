@@ -30,7 +30,7 @@ def add_review(comment, ask, db_path=DB_PATH):
         parsed["sentiment"],
         db_path=db_path,
     )
-    msg = f"已收到第 {new_id} 則評論：{parsed['restaurant']} {parsed['score']} 分（{parsed['sentiment']}）。"
+    msg = f"已收到第 {new_id} 則評論：{parsed['restaurant']} {parsed['score']} 分（{parsed['sentiment']}）。謝謝你的回饋！"
     return _result(True, msg, review_id=new_id)
 
 
