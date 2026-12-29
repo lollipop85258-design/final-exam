@@ -12,6 +12,7 @@ def build_prompt(comment):
         f"餐廳必須從以下選擇（不知道就填「未知」）：{rest_str}\n"
         f"評分必須是 1 到 5 的整數。\n"
         f"情緒必須從以下選擇：{sent_str}\n"
+        f"評論同時有優點和缺點時，情緒判為中立。\n"
         f"例如：二餐|4|正面\n\n"
         f"評論：{comment}"
     )
